@@ -28,12 +28,12 @@ Replace `photo/original.jpg` (landscape, 4:3, at least 1500 px wide), then run `
 
 ## Deploy
 
-Every push to `main` deploys, once these secrets are set in the repository under *Settings → Secrets and variables → Actions*:
+Every push to `main` deploys, with the GitHub environment `production` (*Settings → Environments*). Limit its deployment branches to `main`, and set these two environment secrets in it. Do not also keep them as repository secrets: every workflow in the repository could read them there.
 
 | Secret | Value |
 |---|---|
 | `CLOUDFLARE_API_TOKEN` | An account API token with *Workers / Admin* on the account, and *Workers Routes / Write* on the zone `shady-16.com` only. *Admin* is needed to create the Worker on the first deploy; after that, *Editor* is enough. |
-| `CLOUDFLARE_ACCOUNT_ID` | The account ID from the Cloudflare dashboard. Until it is set, nothing is deployed. It is a secret because the logs of this repository are public. |
+| `CLOUDFLARE_ACCOUNT_ID` | The account ID from the Cloudflare dashboard. It is a secret because the logs of this repository are public. |
 
 The first deploy creates the DNS record and the certificate for `shady-16.com`.
 
