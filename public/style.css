@@ -48,6 +48,8 @@ button { font: inherit; font-size: 16px; min-height: 44px; border: 0; border-rad
 .site-header { height: 80px; display: flex; align-items: center; gap: 32px; }
 .site-header nav { display: flex; gap: 32px; }
 .site-header nav a, .site-footer > a { padding-block: 10px; text-decoration: none; }
+.github { display: inline-flex; align-items: center; gap: 8px; }
+.github svg { margin-top: -2px; }
 .brand { display: flex; align-items: center; gap: 12px; margin-right: auto; min-height: 44px; font-family: var(--serif); font-size: 24px; text-decoration: none; }
 
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding-inline: 28px; border: 1px solid var(--edge); border-radius: 26px; text-decoration: none; }
@@ -56,7 +58,7 @@ button { font: inherit; font-size: 16px; min-height: 44px; border: 0; border-rad
 
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) 47%; align-items: center; padding-left: max(24px, calc(50% - 620px)); }
 .hero-text { display: flex; flex-direction: column; align-items: flex-start; gap: 28px; padding-bottom: 96px; }
-.hero-text p { max-width: 500px; font-size: 21px; line-height: 1.5; }
+.hero-text p { max-width: 500px; text-wrap: balance; font-size: 21px; line-height: 1.5; }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; }
 .rays { width: 100%; height: auto; }
 
