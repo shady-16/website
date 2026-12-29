@@ -48,7 +48,8 @@ button { font: inherit; font-size: 16px; min-height: 44px; border: 0; border-rad
 .site-header { height: 80px; display: flex; align-items: center; gap: 32px; }
 .site-header nav { display: flex; gap: 32px; }
 .site-header nav a, .site-footer > a { padding-block: 10px; text-decoration: none; }
-.github { position: relative; display: inline-flex; align-items: center; gap: 8px; }
+a[target] { position: relative; }
+.github { display: inline-flex; align-items: center; gap: 8px; }
 .github svg { margin-top: -2px; }
 .brand { display: flex; align-items: center; gap: 12px; margin-right: auto; min-height: 44px; font-family: var(--serif); font-size: 24px; text-decoration: none; }
 
