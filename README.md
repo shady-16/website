@@ -20,12 +20,11 @@ npm run check    # checks the configuration without deploying
 
 ## Change the photo
 
-Replace `photo/original.jpg` (landscape, 4:3, at least 1600 px wide), then run `scripts/make-photos.sh`. It needs ImageMagick. Also update:
+Replace `photo/original.jpg` (landscape, 4:3, at least 1500 px wide), then run `scripts/make-photos.sh`. It needs ImageMagick. Also update:
 
-- the photo's `alt` text and the `aria-label` of the rays in `index.html`
+- the photo's `alt` text, the `aria-label` of the rays and the starting values of the sliders in `index.html`
+- the four brightness factors in the script, if a ray comes out too dark or too bright
 - `public/images/share.jpg`, the 1200 × 630 px picture that chats and social networks show for a link
-
-The current photo is a computer-drawn stand-in.
 
 ## Deploy
 
