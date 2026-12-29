@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shady 16: edit your photos, keep the originals</title>
+  <meta name="description" content="A simple photo editor that runs on your own server. Your files are never overwritten.">
+  <link rel="canonical" href="https://shady-16.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shady-16.com/">
+  <meta property="og:title" content="Shady 16: edit your photos, keep the originals">
+  <meta property="og:description" content="A simple photo editor that runs on your own server. Your files are never overwritten.">
+  <meta property="og:image" content="https://shady-16.com/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Edit your photos, keep the originals. Beside it, the rays of the Shady 16 logo showing a park with glass domes.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#18131A">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/absans-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/coconat-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="wrap site-header">
+    <a class="brand" href="/">
+      <svg aria-hidden="true" width="40" height="40" viewBox="0 0 100 100">
+        <clipPath id="logo-header"><rect width="100" height="100" rx="22"/></clipPath>
+        <g clip-path="url(#logo-header)" fill="#B165C1">
+          <rect width="100" height="100" fill="#2A212D"/>
+          <path d="M110.00,-5.12 L40.84,25.67 Q38.64,26.65 38.88,29.04 A45.31,45.31 0 0 1 38.92,29.76 Q38.99,32.17 41.28,31.40 L110.00,8.41 Z"/>
+          <path d="M110.00,12.18 L41.69,35.04 Q38.84,35.99 38.50,38.97 A45.31,45.31 0 0 1 38.15,41.01 Q37.47,43.93 40.43,43.43 L110.00,31.79 Z"/>
+          <path d="M110.00,35.42 L39.23,47.26 Q36.27,47.76 35.16,50.54 A45.31,45.31 0 0 1 33.36,54.16 Q31.83,56.74 34.83,56.82 L110.00,58.79 Z"/>
+          <path d="M110.00,62.37 L32.33,60.33 Q29.33,60.25 27.41,62.55 A45.31,45.31 0 0 1 20.49,68.82 Q18.01,70.52 20.90,71.34 L110.00,96.89 Z"/>
+        </g>
+      </svg>
+      Shady 16
+    </a>
+    <nav aria-label="Main">
+      <a class="wide" href="#features">Features</a>
+      <a class="wide" href="#install">Install</a>
+      <a class="wide" href="https://github.com/alangmeier/shady-16/tree/main/docs">Docs</a>
+      <a href="https://github.com/alangmeier/shady-16">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Edit your photos, keep the originals</h1>
+        <p>Shady 16 is a simple photo editor that runs on your own server. Your files are <strong>never overwritten</strong>.</p>
+        <div class="actions">
+          <a class="button primary" href="#try">Try the demo</a>
+          <a class="button" href="#install">Install it</a>
+        </div>
+      </div>
+      <svg class="rays" role="img" aria-label="The four rays of the Shady 16 logo, each showing the same park with glass domes at a brighter exposure" viewBox="18 -1 82 98">
+          <clipPath id="ray-1"><path d="M110.00,-5.12 L40.84,25.67 Q38.64,26.65 38.88,29.04 A45.31,45.31 0 0 1 38.92,29.76 Q38.99,32.17 41.28,31.40 L110.00,8.41 Z"/></clipPath>
+          <clipPath id="ray-2"><path d="M110.00,12.18 L41.69,35.04 Q38.84,35.99 38.50,38.97 A45.31,45.31 0 0 1 38.15,41.01 Q37.47,43.93 40.43,43.43 L110.00,31.79 Z"/></clipPath>
+          <clipPath id="ray-3"><path d="M110.00,35.42 L39.23,47.26 Q36.27,47.76 35.16,50.54 A45.31,45.31 0 0 1 33.36,54.16 Q31.83,56.74 34.83,56.82 L110.00,58.79 Z"/></clipPath>
+          <clipPath id="ray-4"><path d="M110.00,62.37 L32.33,60.33 Q29.33,60.25 27.41,62.55 A45.31,45.31 0 0 1 20.49,68.82 Q18.01,70.52 20.90,71.34 L110.00,96.89 Z"/></clipPath>
+          <image href="/images/ray-1.webp" x="-7" y="-1" width="130.7" height="98" preserveAspectRatio="none" clip-path="url(#ray-1)"/>
+          <image href="/images/ray-2.webp" x="-7" y="-1" width="130.7" height="98" preserveAspectRatio="none" clip-path="url(#ray-2)"/>
+          <image href="/images/ray-3.webp" x="-7" y="-1" width="130.7" height="98" preserveAspectRatio="none" clip-path="url(#ray-3)"/>
+          <image href="/images/ray-4.webp" x="-7" y="-1" width="130.7" height="98" preserveAspectRatio="none" clip-path="url(#ray-4)"/>
+      </svg>
+    </section>
+
+    <section id="try" class="try">
+      <div class="wrap">
+        <div class="intro">
+          <h2>Move a slider. The photo file stays the same.</h2>
+          <p>Shady 16 writes down <strong>what you changed</strong> and leaves the photo alone. Hold the picture to see the original.</p>
+        </div>
+        <div class="editor">
+          <div class="picture" id="picture">
+            <img id="photo" src="/images/photo.webp" width="1500" height="1125" loading="lazy" draggable="false" alt="Three glass domes in a park, seen past an autumn tree with the sun shining through its leaves">
+            <div id="tone" class="tone"></div>
+            <div id="original" class="original" hidden>Original</div>
+          </div>
+          <form class="controls" id="controls">
+          <h3>Light</h3>
+          <div class="slider">
+            <label for="exposure">Exposure</label><output for="exposure" aria-hidden="true">+0.30</output>
+            <input type="range" id="exposure" min="-2" max="2" step="0.05" value="0.3" autocomplete="off">
+          </div>
+          <div class="slider">
+            <label for="contrast">Contrast</label><output for="contrast" aria-hidden="true">+10</output>
+            <input type="range" id="contrast" min="-100" max="100" step="1" value="10" autocomplete="off">
+          </div>
+          <h3>Color</h3>
+          <div class="slider">
+            <label for="temperature">Temperature</label><output for="temperature" aria-hidden="true">+20</output>
+            <input type="range" id="temperature" min="-100" max="100" step="1" value="20" autocomplete="off">
+          </div>
+          <div class="slider">
+            <label for="saturation">Saturation</label><output for="saturation" aria-hidden="true">+10</output>
+            <input type="range" id="saturation" min="-100" max="100" step="1" value="10" autocomplete="off">
+          </div>
+          <div class="editor-buttons">
+            <button type="button" id="compare" class="compare">Hold to compare</button>
+            <button type="reset" class="reset">Reset</button>
+          </div>
+          <div class="saved">
+            <div>What gets saved</div>
+            <div id="saved" class="saved-lines">light exposure 0.3
+light contrast 10
+color temperature 20
+color saturation 10</div>
+          </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="rules">
+      <div class="wrap">
+        <h2>The Shady 16 rules</h2>
+        <div class="cards">
+        <div class="card">
+          <h3>Open source</h3>
+          <p>Free software under the AGPL-3.0. Read, run, change and share all of it.</p>
+        </div>
+        <div class="card">
+          <h3>Simple to understand</h3>
+          <p>Every control does one clear thing. New features join only when they are just as easy to follow.</p>
+        </div>
+        <div class="card">
+          <h3>Never touches your photos</h3>
+          <p>Edits are small files in Shady 16’s own folder. An edited photo exists <strong>only when you export one</strong>.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="wrap">
+        <h2>Everything you need for a good photo, and little else</h2>
+        <div class="cards">
+        <div class="card">
+          <h3>Light and color</h3>
+          <p>Exposure, contrast, highlights, shadows, whites and blacks. Then temperature, tint, vibrance and saturation. <strong>Reset any slider</strong> on its own.</p>
+        </div>
+        <div class="card">
+          <h3>Camera RAW</h3>
+          <p>Opens CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2 and more. <strong>The server decodes them</strong>, so your laptop or phone doesn’t have to.</p>
+        </div>
+        <div class="card">
+          <h3>Crop and rotate</h3>
+          <p>Crop freely or to a fixed shape, straighten a horizon, rotate and flip.</p>
+        </div>
+        <div class="card">
+          <h3>Your libraries</h3>
+          <p>Point it at a folder on your server, or connect <strong>Immich</strong>. Both are opened read-only.</p>
+        </div>
+        <div class="card">
+          <h3>Export</h3>
+          <p>Save a finished copy as JPEG, PNG, WebP or TIFF, at full resolution.</p>
+        </div>
+        <div class="card">
+          <h3>Desktop and phone</h3>
+          <p><strong>One editor</strong> in the browser that fits the screen you have with you.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="install">
+      <div class="wrap">
+        <div class="install-text">
+          <h2>Running in one container</h2>
+          <p>With Docker on your server, these lines are enough. Put your photos in the <strong>photos</strong> folder, then open port 8080 in a browser.</p>
+          <p>There are no user accounts, so <strong>set an access token</strong> before anyone else can reach it.</p>
+          <a href="https://github.com/alangmeier/shady-16/blob/main/docs/configuration.md">Read the configuration guide</a>
+        </div>
+        <div class="commands">
+          <div id="commands" role="group" aria-label="Install commands">
+            <div>mkdir shady-16 &amp;&amp; cd shady-16</div>
+            <div>curl -LO https://github.com/alangmeier/shady-16/releases/latest/download/compose.yaml</div>
+            <div>mkdir -p photos</div>
+            <div>docker compose up -d</div>
+          </div>
+          <button type="button" id="copy" class="copy">Copy the commands</button>
+          <span id="copied" class="visually-hidden" role="status"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <div class="about">
+      <svg aria-hidden="true" width="48" height="48" viewBox="0 0 100 100">
+        <clipPath id="logo-footer"><rect width="100" height="100" rx="22"/></clipPath>
+        <g clip-path="url(#logo-footer)" fill="#1A0F1C">
+          <rect width="100" height="100" fill="#B165C1"/>
+          <path d="M110.00,-5.12 L40.84,25.67 Q38.64,26.65 38.88,29.04 A45.31,45.31 0 0 1 38.92,29.76 Q38.99,32.17 41.28,31.40 L110.00,8.41 Z"/>
+          <path d="M110.00,12.18 L41.69,35.04 Q38.84,35.99 38.50,38.97 A45.31,45.31 0 0 1 38.15,41.01 Q37.47,43.93 40.43,43.43 L110.00,31.79 Z"/>
+          <path d="M110.00,35.42 L39.23,47.26 Q36.27,47.76 35.16,50.54 A45.31,45.31 0 0 1 33.36,54.16 Q31.83,56.74 34.83,56.82 L110.00,58.79 Z"/>
+          <path d="M110.00,62.37 L32.33,60.33 Q29.33,60.25 27.41,62.55 A45.31,45.31 0 0 1 20.49,68.82 Q18.01,70.52 20.90,71.34 L110.00,96.89 Z"/>
+        </g>
+      </svg>
+      <span>Shady 16 is free software<br>under the AGPL-3.0.</span>
+    </div>
+    <a href="https://github.com/alangmeier/shady-16">GitHub</a>
+    <a href="https://github.com/alangmeier/shady-16/tree/main/docs">Docs</a>
+    <a href="mailto:hello@shady-16.com">hello@shady-16.com</a>
+  </footer>
+</body>
+</html>

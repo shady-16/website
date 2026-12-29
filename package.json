@@ -1,0 +1,11 @@
+{
+  "name": "shady-16-website",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "check": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}
