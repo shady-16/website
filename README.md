@@ -29,12 +29,12 @@ The current photo is a computer-drawn stand-in.
 
 ## Deploy
 
-Every push to `main` deploys, once these are set in the repository under *Settings → Secrets and variables → Actions*:
+Every push to `main` deploys, once these secrets are set in the repository under *Settings → Secrets and variables → Actions*:
 
-| Name | Kind | Value |
-|---|---|---|
-| `CLOUDFLARE_API_TOKEN` | secret | A token with *Account / Workers Scripts / Edit*, and *Zone / Workers Routes / Edit* for `shady-16.com` only |
-| `CLOUDFLARE_ACCOUNT_ID` | variable | The account ID from the Cloudflare dashboard. Until it is set, nothing is deployed. |
+| Secret | Value |
+|---|---|
+| `CLOUDFLARE_API_TOKEN` | A token with *Account / Workers Scripts / Edit*, and *Zone / Workers Routes / Edit* for `shady-16.com` only |
+| `CLOUDFLARE_ACCOUNT_ID` | The account ID from the Cloudflare dashboard. Until it is set, nothing is deployed. It is a secret because the logs of this repository are public. |
 
 The first deploy creates the DNS record and the certificate for `shady-16.com`.
 
