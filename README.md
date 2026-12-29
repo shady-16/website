@@ -32,7 +32,7 @@ Every push to `main` deploys, once these secrets are set in the repository under
 
 | Secret | Value |
 |---|---|
-| `CLOUDFLARE_API_TOKEN` | A token with *Account / Workers Scripts / Edit*, and *Zone / Workers Routes / Edit* for `shady-16.com` only |
+| `CLOUDFLARE_API_TOKEN` | An account API token with *Workers / Admin* on the account, and *Workers Routes / Write* on the zone `shady-16.com` only. *Admin* is needed to create the Worker on the first deploy; after that, *Editor* is enough. |
 | `CLOUDFLARE_ACCOUNT_ID` | The account ID from the Cloudflare dashboard. Until it is set, nothing is deployed. It is a secret because the logs of this repository are public. |
 
 The first deploy creates the DNS record and the certificate for `shady-16.com`.
